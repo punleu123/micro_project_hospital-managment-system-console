@@ -1,0 +1,98 @@
+[
+  {
+    "id": "DOC001",
+    "firstName": "Dr. Sameth",
+    "lastName": "Kosal",
+    "email": "sameth.kosal@hospital.com",
+    "phoneNumber": "+855-10-111-1111",
+    "specialization": "Cardiology",
+    "licenseNumber": "LIC-CARD-2020-001",
+    "yearsOfExperience": 12,
+    "department": "Cardiology Department",
+    "patientIds": [
+      "PAT001",
+      "PAT002"
+    ],
+    "appointmentIds": [
+      "APT001",
+      "APT005"
+    ],
+    "isAvailable": true,
+    "isActive": true,
+    "registrationDate": "2020-01-15T08:00:00.000Z"
+  },
+  {
+    "id": "DOC002",
+    "firstName": "Dr. Nary",
+    "lastName": "Pheaktra",
+    "email": "nary.pheaktra@hospital.com",
+    "phoneNumber": "+855-12-222-2222",
+    "specialization": "Neurology",
+    "licenseNumber": "LIC-NEURO-2019-002",
+    "yearsOfExperience": 15,
+    "department": "Neurology Department",
+    "patientIds": [
+      "PAT002",
+      "PAT001"
+    ],
+    "appointmentIds": [
+      "APT002",
+      "APT004"
+    ],
+    "isAvailable": true,
+    "isActive": true,
+    "registrationDate": "2019-06-20T09:00:00.000Z"
+  },
+  {
+    "id": "DOC003",
+    "firstName": "Dr. Chamroeun",
+    "lastName": "Phal",
+    "email": "chamroeun.phal@hospital.com",
+    "phoneNumber": "+855-15-333-3333",
+    "specialization": "Surgery",
+    "licenseNumber": "LIC-SURG-2018-003",
+    "yearsOfExperience": 18,
+    "department": "Surgery Department",
+    "patientIds": [
+      "PAT003"
+    ],
+    "appointmentIds": [
+      "APT003"
+    ],
+    "isAvailable": true,
+    "isActive": true,
+    "registrationDate": "2018-03-10T10:00:00.000Z"
+  },
+  {
+    "id": "DOC004",
+    "firstName": "Dr. Sokea",
+    "lastName": "Mao",
+    "email": "sokea.mao@hospital.com",
+    "phoneNumber": "+855-18-444-4444",
+    "specialization": "General Medicine",
+    "licenseNumber": "LIC-GENMED-2021-004",
+    "yearsOfExperience": 8,
+    "department": "General Medicine Department",
+    "patientIds": [],
+    "appointmentIds": [],
+    "isAvailable": true,
+    "isActive": true,
+    "registrationDate": "2021-02-14T08:30:00.000Z"
+  },
+  {
+    "id": "DOC005",
+    "firstName": "Dr. Rithmony",
+    "lastName": "Tang",
+    "email": "rithmony.tang@hospital.com",
+    "phoneNumber": "+855-19-555-5555",
+    "specialization": "Pediatrics",
+    "licenseNumber": "LIC-PED-2020-005",
+    "yearsOfExperience": 10,
+    "department": "Pediatrics Department",
+    "patientIds": [],
+    "appointmentIds": [],
+    "isAvailable": true,
+    "isActive": true,
+    "registrationDate": "2020-05-22T14:00:00.000Z"
+  }
+]

@@ -1,0 +1,100 @@
+[
+  {
+    "id": "PAT001",
+    "firstName": "Ahmed",
+    "lastName": "Hassan",
+    "email": "ahmed.hassan@email.com",
+    "phoneNumber": "+855-98-888-8888",
+    "dateOfBirth": "1990-05-15",
+    "gender": "male",
+    "address": "123 Sihanouk Blvd, Phnom Penh",
+    "medicalHistory": [
+      "Hypertension",
+      "Diabetes Type 2"
+    ],
+    "appointmentIds": [
+      "APT001",
+      "APT004"
+    ],
+    "registrationDate": "2024-01-10T10:00:00.000Z",
+    "lastVisitDate": "2025-11-28T14:30:00.000Z",
+    "isActive": true
+  },
+  {
+    "id": "PAT002",
+    "firstName": "Sophia",
+    "lastName": "Martinez",
+    "email": "sophia.martinez@email.com",
+    "phoneNumber": "+855-77-666-6666",
+    "dateOfBirth": "1995-08-22",
+    "gender": "female",
+    "address": "456 Independence Blvd, Phnom Penh",
+    "medicalHistory": [
+      "Migraines",
+      "Allergies"
+    ],
+    "appointmentIds": [
+      "APT002",
+      "APT005"
+    ],
+    "registrationDate": "2024-03-15T14:20:00.000Z",
+    "lastVisitDate": "2025-12-10T11:00:00.000Z",
+    "isActive": true
+  },
+  {
+    "id": "PAT003",
+    "firstName": "Khmer",
+    "lastName": "Srey",
+    "email": "khmer.srey@email.com",
+    "phoneNumber": "+855-88-999-9999",
+    "dateOfBirth": "1988-03-08",
+    "gender": "male",
+    "address": "789 Monivong Blvd, Phnom Penh",
+    "medicalHistory": [
+      "Recent Surgery",
+      "Arthritis"
+    ],
+    "appointmentIds": [
+      "APT003"
+    ],
+    "registrationDate": "2024-06-20T09:30:00.000Z",
+    "lastVisitDate": "2025-12-05T16:45:00.000Z",
+    "isActive": true
+  },
+  {
+    "id": "PAT004",
+    "firstName": "John",
+    "lastName": "Smith",
+    "email": "john.smith@email.com",
+    "phoneNumber": "+855-92-555-5555",
+    "dateOfBirth": "1985-11-30",
+    "gender": "male",
+    "address": "321 Preah Norodom Blvd, Phnom Penh",
+    "medicalHistory": [
+      "Cholesterol",
+      "Obesity"
+    ],
+    "appointmentIds": [],
+    "registrationDate": "2024-08-12T11:15:00.000Z",
+    "lastVisitDate": "2025-11-15T13:20:00.000Z",
+    "isActive": true
+  },
+  {
+    "id": "PAT005",
+    "firstName": "Emily",
+    "lastName": "Johnson",
+    "email": "emily.johnson@email.com",
+    "phoneNumber": "+855-87-444-4444",
+    "dateOfBirth": "1992-07-25",
+    "gender": "female",
+    "address": "654 Sothearos Blvd, Phnom Penh",
+    "medicalHistory": [
+      "Asthma",
+      "Eczema"
+    ],
+    "appointmentIds": [],
+    "registrationDate": "2024-09-05T15:45:00.000Z",
+    "lastVisitDate": "2025-12-01T10:30:00.000Z",
+    "isActive": true
+  }
+]

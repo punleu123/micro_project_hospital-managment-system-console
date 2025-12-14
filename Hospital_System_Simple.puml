@@ -1,0 +1,110 @@
+@startuml Hospital_System_Simple
+!define ABSTRACT abstract
+
+skinparam classBackgroundColor #E1F5FE
+skinparam classBorderColor #01579B
+skinparam arrowColor #01579B
+skinparam backgroundColor #F5F5F5
+
+' ==================== ENUMS ====================
+
+enum AppointmentStatus {
+    NOT_SCHEDULED
+    SCHEDULED
+    IN_PROGRESS
+    COMPLETED
+    CANCELLED
+}
+
+enum AppointmentType {
+    CHECK_UP
+    CONSULTATION
+    FOLLOW_UP
+    PROCEDURE
+    EMERGENCY
+}
+
+' ==================== MODELS ====================
+
+class Patient {
+    - id: String
+    - name: String
+    - email: String
+    - phone: String
+    - medicalHistory: String
+    - appointmentIds: List<String>
+    - registrationDate: DateTime
+    - lastVisitDate: DateTime?
+    - isActive: bool
+    --
+    + toJson(): Map<String, dynamic>
+    + {static} fromJson(json): Patient
+}
+
+class Doctor {
+    - id: String
+    - name: String
+    - email: String
+    - phone: String
+    - specialization: String
+    - licenseNumber: String
+    - yearsOfExperience: int
+    - appointmentIds: List<String>
+    - patientIds: List<String>
+    - department: String
+    - hireDate: DateTime
+    - isAvailable: bool
+    - isActive: bool
+    --
+    + toJson(): Map<String, dynamic>
+    + {static} fromJson(json): Doctor
+}
+
+class Appointment {
+    - id: String
+    - patientId: String
+    - doctorId: String
+    - scheduledDateTime: DateTime
+    - type: AppointmentType
+    - status: AppointmentStatus
+    - notes: String?
+    - createdAt: DateTime
+    - updatedAt: DateTime?
+    - cancelledAt: DateTime?
+    - cancellationReason: String?
+    --
+    + isFuture: bool
+    + isPast: bool
+    + isToday: bool
+    + startAppointment(): void
+    + completeAppointment(): void
+    + cancel(reason: String): void
+    + markAsNoShow(): void
+    + reschedule(newDateTime: DateTime): void
+    + toJson(): Map<String, dynamic>
+    + {static} fromJson(json): Appointment
+}
+
+' ==================== RELATIONSHIPS ====================
+
+Patient "1" --* Appointment : schedules
+Doctor "1" --* Appointment : conducts
+Appointment "*" o-- "1" AppointmentStatus : status
+Appointment "*" o-- "1" AppointmentType : type
+
+note right of Patient
+    Each patient can have
+    multiple appointments
+end note
+
+note right of Doctor
+    Each doctor can conduct
+    multiple appointments
+end note
+
+note right of Appointment
+    Appointment connects
+    Patient and Doctor
+    with specific status/type
+end note
+@enduml

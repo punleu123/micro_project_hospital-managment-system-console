@@ -1,0 +1,14 @@
+name: micro_project_hospital_managment_system_console
+description: Professional Hospital Appointment Management System built with Clean Architecture
+version: 1.0.0
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  uuid: ^4.0.0
+
+dev_dependencies:
+  test: ^1.25.0
+  lints: ^2.1.0

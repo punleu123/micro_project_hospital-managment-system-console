@@ -1,0 +1,55 @@
+{
+  "appointments": [
+    {
+      "id": "APT001",
+      "patientId": "PAT001",
+      "doctorId": "DOC001",
+      "scheduledDateTime": "2025-12-20T09:00:00.000Z",
+      "type": "checkUp",
+      "status": "scheduled",
+      "notes": "Regular health checkup",
+      "createdAt": "2025-12-14T08:00:00.000Z"
+    },
+    {
+      "id": "APT002",
+      "patientId": "PAT002",
+      "doctorId": "DOC002",
+      "scheduledDateTime": "2025-12-18T10:30:00.000Z",
+      "type": "consultation",
+      "status": "scheduled",
+      "notes": "Consultation for headaches",
+      "createdAt": "2025-12-14T08:15:00.000Z"
+    },
+    {
+      "id": "APT003",
+      "patientId": "PAT003",
+      "doctorId": "DOC003",
+      "scheduledDateTime": "2025-12-21T14:00:00.000Z",
+      "type": "followUp",
+      "status": "scheduled",
+      "notes": "Follow-up after surgery",
+      "createdAt": "2025-12-14T08:30:00.000Z"
+    },
+    {
+      "id": "APT004",
+      "patientId": "PAT001",
+      "doctorId": "DOC002",
+      "scheduledDateTime": "2025-12-22T11:00:00.000Z",
+      "type": "checkUp",
+      "status": "scheduled",
+      "notes": "Blood pressure monitoring",
+      "createdAt": "2025-12-14T09:00:00.000Z"
+    },
+    {
+      "id": "APT005",
+      "patientId": "PAT002",
+      "doctorId": "DOC001",
+      "scheduledDateTime": "2025-12-19T15:30:00.000Z",
+      "type": "consultation",
+      "status": "scheduled",
+      "notes": "Dental consultation",
+      "createdAt": "2025-12-14T09:15:00.000Z"
+    }
+  ]
+}
+
